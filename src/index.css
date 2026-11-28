@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+
+  /* Exact RetailFlow Light Mode Palette */
+  --bg-app: #E6E9E7;
+  --bg-card: #FFFFFF;
+  --bg-sidebar: #253B36;
+  --bg-subtle: #F3F5F4;
+  --color-primary: #476B59;
+  --color-primary-hover: #3B594A;
+  --color-primary-contrast: #FFFFFF;
+  --text-main: #253B36;
+  --text-muted: #718078;
+  --border-color: #D4DCD7;
+
+  /* Semantic accents */
+  --badge-success-bg: #E3F1E8;
+  --badge-success-text: #1E563B;
+  --badge-warn-bg: #FDF2DC;
+  --badge-warn-text: #7A4B00;
+  --badge-danger-bg: #FBE4E4;
+  --badge-danger-text: #8B1E1E;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+.dark {
+  /* Exact RetailFlow Dark Mode Palette */
+  --bg-app: #151D1B;
+  --bg-card: #202B27;
+  --bg-sidebar: #111715;
+  --bg-subtle: #1A2420;
+  --color-primary: #91B9A3;
+  --color-primary-hover: #A4C7B4;
+  --color-primary-contrast: #151D1B;
+  --text-main: #E1E8E4;
+  --text-muted: #A0B1A8;
+  --border-color: #35443E;
+
+  /* Semantic accents (high contrast on dark surfaces) */
+  --badge-success-bg: rgba(145, 185, 163, 0.16);
+  --badge-success-text: #A5D1B9;
+  --badge-warn-bg: rgba(245, 185, 66, 0.16);
+  --badge-warn-text: #F7C96E;
+  --badge-danger-bg: rgba(242, 116, 116, 0.16);
+  --badge-danger-text: #F5A3A3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible focus outlines */
+:where(a:any-link, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling */
+:root {
+  scrollbar-color: var(--border-color) var(--bg-app);
+}
+
+/* Visually hidden utility for screen-reader-only text */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Forced Colors Mode accessibility */
+@media (forced-colors: active) {
+  .rf-card,
+  .rf-btn-primary,
+  .rf-badge {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* Radix Toast animations */
+@keyframes toastSlideIn {
+  from {
+    transform: translateX(calc(100% + 24px));
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes toastFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.rf-toast-root[data-state='open'] {
+  animation: toastSlideIn 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.rf-toast-root[data-state='closed'] {
+  animation: toastFadeOut 120ms ease-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rf-toast-root[data-state='open'],
+  .rf-toast-root[data-state='closed'] {
+    animation: none;
+  }
+}
+
+/* Print-ready receipt styling */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  #printable-receipt,
+  #printable-receipt * {
+    visibility: visible !important;
+  }
+
+  #printable-receipt {
+    position: fixed !important;
+    inset: 0 !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+    width: 100% !important;
+    max-width: 420px !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
