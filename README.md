@@ -32,4 +32,4 @@ Follow these steps to run **RetailFlow** locally on your machine:
 ### 1. Clone the repository
 ```bash
 git clone [https://github.com/](https://github.com/)<your-github-username>/retailflow-pos.git
-cd retailflow-pos
+cd retailflow-pos](https://github.com/Anant263/RetailFlow-POS.git)
