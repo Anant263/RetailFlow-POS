@@ -1,35 +1,33 @@
 # RetailFlow — POS, Billing & Inventory Management
 
-**RetailFlow** is a modern, fast, and intuitive web-based Point of Sale (POS), billing, and inventory management system designed to streamline retail checkout workflows, track stock levels in real time, and generate accurate customer invoices.
+🔗 **Live Website:** [retailflow-pos-chi.vercel.app](https://retailflow-pos-chi.vercel.app)
 
-🔗 **Live Demo:** [retailflow-pos-chi.vercel.app](https://retailflow-pos-chi.vercel.app/)
+## 📌 What is RetailFlow?
 
----
+**RetailFlow** is a modern, web-based Point of Sale (POS), billing, and inventory management platform built to simplify day-to-day retail store operations. 
 
-## ✨ Key Features
+Small and medium-sized retail businesses often struggle with slow manual billing, disconnected stock spreadsheets, and delayed visibility into daily sales. RetailFlow brings the checkout counter, product inventory, and sales reporting together into a single, fast browser interface—eliminating the need for expensive, bulky legacy POS hardware.
 
-- **⚡ Fast Checkout & POS Billing:** Intuitive cart management with instant item search, quantity adjustments, discount application, and automated tax/total calculations.
-- **📦 Real-Time Inventory Tracking:** Monitor stock levels, add/edit product SKUs, categorize items, and receive low-stock alerts to prevent stockouts.
-- **🧾 Invoice & Receipt Generation:** Generate clean, itemized customer receipts ready for print or digital export.
-- **📊 Sales & Revenue Analytics:** Track daily revenue, top-selling products, and transaction history through an actionable dashboard.
-- **📱 Responsive Design:** Optimized for desktop terminals, tablets, and mobile browsers for flexible store operations.
-
----
-
-## 🛠️ Tech Stack
-
-- **Frontend:** React, TypeScript, Vite
-- **Styling:** Tailwind CSS, Lucide Icons
-- **State & Storage:** React Hooks / LocalStorage *(or Supabase / Backend DB — update if applicable)*
-- **Deployment:** Vercel
+### Core Capabilities
+* **Point of Sale (POS) Checkout:** Fast product lookup, dynamic cart management, instant quantity and discount adjustments, and automated tax and total calculations.
+* **Inventory Management:** Real-time stock tracking across product SKUs, category organization, and low-stock visibility so store operators always know what needs restocking.
+* **Digital Receipt & Invoice Generation:** Generates clear, itemized customer bills immediately upon checkout completion.
+* **Sales & Revenue Insights:** Gives business owners a clear overview of daily revenue, transaction history, and top-performing products.
 
 ---
 
-## 🚀 Getting Started
+## 🛠️ Technology Stack
 
-Follow these steps to run **RetailFlow** locally on your machine:
+RetailFlow is engineered as a fast, responsive client-side web application using modern frontend technologies:
 
-### 1. Clone the repository
-```bash
-git clone [https://github.com/](https://github.com/)<your-github-username>/retailflow-pos.git
-cd retailflow-pos](https://github.com/Anant263/RetailFlow-POS.git)
+* **Frontend Framework:** **React** with **TypeScript** — Ensures type-safe business logic for billing calculations, cart state, and inventory updates while keeping the UI modular and maintainable.
+* **Build Tool:** **Vite** — Provides rapid bundling and optimized production builds for near-instant page loads.
+* **Styling & UI:** **Tailwind CSS** & **Lucide Icons** — Delivers a clean, high-contrast interface designed for speed and readability across desktop terminals, tablets, and mobile screens.
+* **State & Data Persistence:** Client-side state management with browser storage *(or backend database integration)* for responsive, zero-latency cart and inventory operations.
+* **Hosting & Deployment:** **Vercel** — Deployed on a global edge network with continuous deployment and HTTPS out of the box.
+
+---
+
+## 👨‍💻 Built By
+
+**Anant Srivastava** 
